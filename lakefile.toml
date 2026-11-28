@@ -1,0 +1,25 @@
+name = "ProofConferenceDiagonalDeterminants"
+version = "0.1.0"
+defaultTargets = ["Result"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Result"
+roots = ["Result"]
+globs = ["Result"]
+
+[[lean_lib]]
+name = "Quantum"
+srcDir = "."
+roots = ["Quantum.Hadamard.Basic", "Quantum.Hadamard.Conference", "Quantum.Hadamard.ConferenceBalancedMean", "Quantum.Hadamard.ConferenceCubicEstimate", "Quantum.Hadamard.ConferenceCubicMatrix", "Quantum.Hadamard.ConferenceCubicThreshold", "Quantum.Hadamard.ConferenceDiagonalAverage", "Quantum.Hadamard.ConferencePrincipalDet", "Quantum.Hadamard.ConferenceShiftedLog", "Quantum.Hadamard.ConferenceShiftedThreshold", "Quantum.Hadamard.DeterminantRatioEstimate", "Quantum.Hadamard.DeterminantRatioEstimateConference", "Quantum.Hadamard.DeterminantRatioEstimateLimit", "Quantum.Hadamard.DeterminantRatioEstimateMatrix", "Quantum.Hadamard.DeterminantRatioEstimateUnbalanced", "Quantum.Hadamard.Paley", "Quantum.Hadamard.PaleySecond", "Quantum.Hadamard.ProjectivePaleyDeterminant", "Quantum.Hadamard.ProjectiveQuadraticBalance", "Quantum.Hadamard.TorusFrobeniusPaley"]
+globs = ["Quantum.Hadamard.Basic", "Quantum.Hadamard.Conference", "Quantum.Hadamard.ConferenceBalancedMean", "Quantum.Hadamard.ConferenceCubicEstimate", "Quantum.Hadamard.ConferenceCubicMatrix", "Quantum.Hadamard.ConferenceCubicThreshold", "Quantum.Hadamard.ConferenceDiagonalAverage", "Quantum.Hadamard.ConferencePrincipalDet", "Quantum.Hadamard.ConferenceShiftedLog", "Quantum.Hadamard.ConferenceShiftedThreshold", "Quantum.Hadamard.DeterminantRatioEstimate", "Quantum.Hadamard.DeterminantRatioEstimateConference", "Quantum.Hadamard.DeterminantRatioEstimateLimit", "Quantum.Hadamard.DeterminantRatioEstimateMatrix", "Quantum.Hadamard.DeterminantRatioEstimateUnbalanced", "Quantum.Hadamard.Paley", "Quantum.Hadamard.PaleySecond", "Quantum.Hadamard.ProjectivePaleyDeterminant", "Quantum.Hadamard.ProjectiveQuadraticBalance", "Quantum.Hadamard.TorusFrobeniusPaley"]
+
+[[lean_lib]]
+name = "ConferenceStatements"
+srcDir = "verification/conference"
+roots = ["Statement", "Verify"]
+globs = ["Statement", "Verify"]
