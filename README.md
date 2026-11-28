@@ -1,5 +1,7 @@
 # Determinants of diagonal sign completions of symmetric conference matrices
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#conference-and-near-hadamard-matrices). The related active repository addresses [near-Hadamard Problem 15](https://github.com/4ndrxxs/near-hadamard-problem-15).
+
 How large can the absolute determinant of a symmetric conference matrix become when its zero diagonal is filled with signs, and how does the proportion of positive signs affect it?
 
 ## Theorem
